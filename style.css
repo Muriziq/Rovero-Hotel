@@ -1,0 +1,368 @@
+@import url("https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Headland+One&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Londrina+Solid:wght@100;300;400;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+body{
+    max-width: 100vw;
+    position: relative;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 3rem;
+    background-color: #6b5304cc;
+    position: fixed;
+    width: 100%;
+    align-items: center;
+    backdrop-filter: blur(30px);
+    z-index: 2;
+}
+header > div{
+    width: 150px;
+}
+header > div:last-of-type{
+    display: flex;
+    justify-content: flex-end;
+}
+header img{
+    height: auto;
+    width: 100%;
+    
+}
+header button{
+    padding: 0.7rem 1rem;
+    border: none;
+    background-color: #ebb915;
+    font-family: inherit;
+    border-radius: 0.2rem;
+}
+header nav{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    height: 100%;
+}
+header a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.first{
+    padding: 8rem 4rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    z-index: 1;
+}
+.first::before{
+    position:absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    opacity: 0.3;
+}
+.first h1{
+    width: 550px;
+    font-size: 2.7rem;
+    color: #ffffff;
+    font-weight: 700;
+}
+.first > p{
+    width: 520px;
+    color: #ffffff;
+    font-family: "Londrina",sans-serif;
+}
+.first1{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    background-color: #ffffff;
+    border-radius: 0.5rem;
+    height: 80px;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+
+}
+.first > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: -2;
+}
+.first1 > div{
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ border-right: 1px solid #6b5304;
+ padding: 1rem;
+text-wrap: nowrap;
+height: 100%;
+
+}
+.first1 > div > div{
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+    color: #ebb915;
+    font-size: 0.9rem;
+    font-weight: 400;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.first1 img{
+    height: auto;
+    width: 15px;
+}
+.first1 > div > p{
+    color: #6b5304cc;
+    font-family: "Pacifico",sans-serif;
+        font-size: 0.9rem;
+}
+.first1 span{
+    font-weight: 600;
+    font-size: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+}
+.first1 > div:last-of-type{
+    background-color: #6b5304;
+    color: #ffffff;
+    border: none;
+    
+}
+.second{
+    background-color: #322d1b;
+        padding: 4rem 1rem;
+        color: #ffffff;    
+}
+.second,.third{
+
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;                                                                               rem;
+}
+.second > div{
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+    border-radius: 1rem;
+}
+.second > section,.third  > section{
+    width: 500px;
+    display:  flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.second > div img,.third > div img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.second h2,.third h2{
+    font-size: 2rem;
+}
+.second p{
+    font-family: "Headland One",sans-serif;
+}
+.second section > div{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.second section > div >div{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+     font-family: "Headland One",sans-serif;
+}
+.second section img{
+    height: 30px;
+    width: auto;
+}
+.firstsec{
+    background-color: #6B5304;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    font-weight: 600;
+    align-items: center;
+    color: #ffffff;
+
+        margin-top: 2rem;
+}
+
+
+.firstsec > div{
+            font-family: "Headland One",sans-serif;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+}
+.firstsec img{
+    height: 40px;
+    width: auto;
+}
+.third{
+    padding: 3rem 1rem 0;
+}
+.third > div{
+    height: 500px;
+    width: 400px;
+    border-radius: 1.5rem;
+    overflow: hidden;
+}
+.third1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.third1 > div{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.9rem;
+
+}
+.third1 p{
+    font-family: "Headland One",sans-serif;
+    color: #6B5304;
+}
+.third1 h3{
+    font-size: 1.3rem;
+}
+.fourth{
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+.fourth > div{
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    padding: 0.7rem 2rem;
+    border-radius:1.5rem;
+    background-color:#6B5304;
+    border: 2px solid #ebb915;
+    color: #ffffff;
+    font-weight: 600;
+
+}
+.fourth > p{
+    width: 700px;
+    text-align: center;
+}
+.fourth h1{
+    font-size: 3rem;
+}
+.fourth > button{
+    border: none;
+    background-color: #ebb915;
+    padding: 0.7rem 2rem;
+    font-weight: 600;
+    color: #ffffff;
+    border-radius: 0.3rem;
+}
+.fourth > section{
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: row;
+    gap:2rem;
+    flex-wrap: wrap;
+}
+.fourth1{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.fourth1 > div{
+    height: 270px;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+.fourth1 > div > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.fourth2{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+.fourth2 > div{
+    display: flex;
+    flex-direction: row;
+    gap: 0.3rem;
+}
+.fourth2 img{
+    width: 23px;
+    height: auto;
+    object-fit: cover;
+}
+.fourth1 p{
+    font-size: 0.9rem;
+    color: #00000094;
+}
+.fourth2 h3{
+    font-size: 1.5rem;
+}
+.fourth3{
+    padding-right: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.fourth3 > section,.fourth3 > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.fourth3 > section > div:first-of-type p{
+    color: #000000;
+    font-family: "Headland One",sans-serif;
+
+}
+.fourth3 button{
+    padding: 0.7rem 1rem;
+    border: none;
+    background-color: #6B5304;
+    color: #ffffff;
+    font-weight: 500;
+}
+.fourth3 a{
+    font-size: 0.8rem;
+    color: #000000;
+    font-weight: 600;
+
+}
